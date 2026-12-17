@@ -1,1 +1,2 @@
-Colores: blanco y verde
+Colores: blanco y verdeColores: blanco y verde
+Fondo: crema claro
